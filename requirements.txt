@@ -1,0 +1,9 @@
+# Anchor Station — runtime dependency for the native desktop window
+# (backend/app.py). The front-end (index.html + src/) needs nothing installed;
+# everything else app.py uses is the Python standard library.
+#
+# macOS note: pywebview pulls in PyObjC for the built-in WebKit backend, which
+# needs Python 3.11-3.13 (3.14 is too new for PyObjC as of this v1.0.0 snapshot).
+# Checked with 6.2.1. That release already marks the dialog constants this app uses
+# (OPEN_DIALOG, FOLDER_DIALOG) for removal, so the next major version is held back.
+pywebview>=5.0,<7

@@ -1,0 +1,31 @@
+# Local environment (rebuilt by the launcher; never ship it)
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# JS test dependency (rebuilt with `npm i -D jsdom`)
+node_modules/
+package-lock.json
+
+# Runtime + personal session data — never commit research notes / sessions
+data/
+
+# Archived backups (local only)
+archive/
+
+# Internal handoff / planning notes (not for distribution)
+handoff/
+context/
+
+# Local media (reference images, screenshots, social posts)
+screenshots/
+social/
+
+# Frozen test fixture (personal session snapshot)
+test/fixtures/
+
+# OS cruft
+.DS_Store

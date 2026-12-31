@@ -1,0 +1,28 @@
+Anchor Station — v1.0.0  (wrap / deposit-ready source set)
+Author : Jeong-Pyo Han (THE BIO-ARCHITECTONIC)
+Date   : 2026-06-26  (revised 2026-12-31 for the first public commit)
+License: MIT (see LICENSE)
+
+This folder is the clean, distributable source set — code + documentation only.
+Zip this folder for the copyright source deposit.
+
+CONTENTS
+  index.html, anchor-station-v1.0.0.html   front-end (modular shell + the v1.0.0 single-file build, with one later security fix)
+  src/           modular front-end: core (pure logic) · platform (14-method seam) · ui
+  backend/       Python: app.py · anchor_api.py · store.py (+ test_*.py)
+  test/          JavaScript test suites (+ helpers/sample.mjs, the synthetic notes they use)
+  docs/          demo.gif, the animation shown in README.md, and demo.mp4, the same demo as 1080p video (mock notes)
+  LICENSE · README.md · THIRD_PARTY.md · WRAP_README.md · requirements.txt · .gitignore · start_mac.command
+
+DELIBERATELY NOT INCLUDED (personal / runtime / internal — not authored software)
+  data/  · context/  · screenshots/  · social/  · archive/  · test/fixtures/  · handoff/ + refactor plan
+  .venv/ · __pycache__/ · node_modules/ · .DS_Store
+
+RUN (macOS, Python 3.11-3.13): double-click start_mac.command   (see WRAP_README.md)
+TEST: node test/<name>.test.mjs (ui.integration needs jsdom) ; python3 backend/test_<name>.py
+  (Every suite runs on the files here alone; see the Tests section of README.md.)
+
+NOTE: the system-architecture diagrams (EN/KR) are kept with the project, not in
+      this deposit. A diagram is a separate type of work from the program.
+
+Copyright (c) 2026 Jeong-Pyo Han (THE BIO-ARCHITECTONIC). MIT License.
