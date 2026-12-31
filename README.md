@@ -9,7 +9,7 @@
 
 [![Anchor Station demo: three anchors typed in a Markdown editor, the file dropped into Anchor Station, then the cards filtered by tag, searched and flagged](docs/demo.gif)](docs/demo.mp4)
 
-*The demo uses mock notes. Click it for the full video (1080p, no sound): [`docs/demo.mp4`](docs/demo.mp4).*
+*The demo uses mock notes. The full video (1080p, no sound) is a download: [`docs/demo.mp4`](docs/demo.mp4).*
 
 ---
 
